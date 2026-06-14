@@ -23,7 +23,7 @@ This project demonstrates the **classic N-Queens problem** — placing N queens 
 
 ---
 
-## 🛠️ Setup & Run
+## 🛠️ Setup & Run...
 
 ### 1️⃣ Clone the Repository
 ```bash
